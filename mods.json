@@ -1,0 +1,16 @@
+[
+  {
+    "id": "keybind_presets",
+    "name": "Keybind Presets",
+    "version": "1.0.0",
+    "file": "keybind-presets-1.0.0+1.21.11.jar",
+    "sha256": "a12464e8adcd14e9f13f1a92e9f106e1198095bd9ff6c0b46f0861b3f4aee9b6"
+  },
+  {
+    "id": "shadegui",
+    "name": "ShadeGUI",
+    "version": "1.5.0",
+    "file": "shadegui-1.5.0+1.21.11.jar",
+    "sha256": "435777f7597c81acc69b05ed68f892b53d57f32d56328dca2bfe38095f4ad9b2"
+  }
+]
